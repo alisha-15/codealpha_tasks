@@ -2,7 +2,9 @@
 
 A fashion shopping app that helps people choose with confidence.
 
-**Figma file:** https://www.figma.com/design/hcEmBtkzbHnlsrsmBjnybo/Login\_page?node-id=15-2
+**Figma file:**
+
+https://www.figma.com/design/hcEmBtkzbHnlsrsmBjnybo/Login\_page?node-id=15-2
 
 **Clickable prototype:** 
 
